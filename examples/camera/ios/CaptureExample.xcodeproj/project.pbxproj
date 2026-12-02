@@ -341,7 +341,7 @@
 			repositoryURL = "https://github.com/model-health/model-health-capture-swift";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 0.1.0;
+				minimumVersion = 0.1.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
